@@ -2,7 +2,7 @@
 
 Bu depo, **Drupal CMS 2.3.1** kurulumunu kullanıcının kendi sunucusunda başlatmak için hazırlanmıştır.
 
-**Web sitesi:** [RBarut33](https://rbarut33.lxi.be/?utm_source=RBarut33-DrupAll)
+**Git deposundan web sitesi:** [https://rbarut33.lxi.be/](https://rbarut33.lxi.be/?utm_source=GitDeposu-RBarut33-DrupAll)
 
 ## Kurulum
 
