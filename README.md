@@ -2,6 +2,8 @@
 
 Bu depo, **Drupal CMS 2.3.1** kurulumunu kullanıcının kendi sunucusunda başlatmak için hazırlanmıştır.
 
+**Web sitesi:** [RBarut33](https://rbarut33.lxi.be/?utm_source=RBarut33-DrupAll)
+
 ## Kurulum
 
 Sunucuda PHP 8.3 veya üzeri, Composer 2.9.8 veya üzeri ve Drupal'ın desteklediği bir MySQL/MariaDB veritabanı bulunmalıdır.
